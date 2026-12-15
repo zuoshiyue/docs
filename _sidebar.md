@@ -1,0 +1,17 @@
+- 入门
+  - [快速开始](guide/index.md)
+  - [站点总览](services/index.md)
+- 服务手册
+  - [星图 · Atlas](services/atlas.md)
+  - [热榜雷达](services/trending-radar.md)
+  - [油价看板](services/oil-price-viewer.md)
+  - [金价看板](services/gold-price-viewer.md)
+  - [晨杯](services/aqua-cup.md)
+  - [星轨画廊](services/image-gallery.md)
+- 开发
+  - [部署链路](guide/deploy.md)
+  - [视觉家规](guide/style.md)
+  - [踩过的坑](guide/pitfalls.md)
+  - [常见问题](guide/faq.md)
+- 关于
+  - [关于本站](about/index.md)
