@@ -1,6 +1,12 @@
-# 文档站
+# 文档站 · Docs
 
-这里是 **zuoshiyue** 自建 GitHub Pages 站点的使用与开发手册：每个站点做什么、数据从哪来、怎么改、怎么发布、以及踩过的坑。
+> zuoshiyue 自建 GitHub Pages 站点的使用与开发手册：每个站点做什么、数据从哪来、怎么改、怎么发布，以及踩过的坑。
+
+🔗 在线站点：<https://zuoshiyue.github.io/docs/> · 源码：<https://github.com/zuoshiyue/docs>
+
+这里是 **zuoshiyue** 各站点的总手册。本页由 docsify 渲染，卡片即导航入口。
+
+## 🛰 自建服务
 
 <div class="grid-cards">
   <a class="card" href="#/services/atlas.md"><span class="k">NAVIGATION</span><b>星图 · Atlas</b><span>总入口。自动发现仓库、巡检服务健康、顶栏带时钟与天气的导航站。</span></a>
@@ -11,7 +17,7 @@
   <a class="card" href="#/services/image-gallery.md"><span class="k">GALLERY</span><b>星轨画廊</b><span>个人图片集：瀑布流排布、灯箱放大、分类筛选与键盘导航。</span></a>
 </div>
 
-## 三个最常见动作
+## 🧭 常见操作
 
 <div class="grid-cards">
   <a class="card" href="#/guide/deploy.md"><span class="k">DEPLOY</span><b>改了内容怎么上线</b><span>push 到 main → CI 自动发布，通常 1 分钟内生效。</span></a>
@@ -19,7 +25,7 @@
   <a class="card" href="#/guide/pitfalls.md"><span class="k">PITFALLS</span><b>踩过的坑</b><span>推送被拒、workflow 改不了、TLS 握手失败——都写在这儿了。</span></a>
 </div>
 
-## 站点地址
+## 🔗 站点地址
 
 | 站点 | 地址 | 仓库 |
 | --- | --- | --- |
@@ -27,7 +33,7 @@
 | 本文档站 | [zuoshiyue.github.io/docs](https://zuoshiyue.github.io/docs/) | [zuoshiyue/docs](https://github.com/zuoshiyue/docs) |
 | 热榜雷达 | [/trending-radar](https://zuoshiyue.github.io/trending-radar/) | [trending-radar](https://github.com/zuoshiyue/trending-radar) |
 | 油价看板 | [/oil-price-viewer](https://zuoshiyue.github.io/oil-price-viewer/) | [oil-price-viewer](https://github.com/zuoshiyue/oil-price-viewer) |
-| 金价看板 | [/gold-price-viewer](https://github.com/zuoshiyue/gold-price-viewer/) | [gold-price-viewer](https://github.com/zuoshiyue/gold-price-viewer) |
+| 金价看板 | [/gold-price-viewer](https://zuoshiyue.github.io/gold-price-viewer/) | [gold-price-viewer](https://github.com/zuoshiyue/gold-price-viewer) |
 | 晨杯 | [/aqua-cup](https://zuoshiyue.github.io/aqua-cup/) | [aqua-cup](https://github.com/zuoshiyue/aqua-cup) |
 | 星轨画廊 | [/image-gallery](https://zuoshiyue.github.io/image-gallery/) | [image-gallery](https://github.com/zuoshiyue/image-gallery) |
 
